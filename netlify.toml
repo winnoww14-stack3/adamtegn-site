@@ -1,0 +1,13 @@
+# Only the advisor sign-up page is made public, nothing else from this repository.
+[build]
+  publish = "website"
+  command = ""
+  # A new version only when the page itself changed, not at every change of the app.
+  ignore = "[ -n \"$CACHED_COMMIT_REF\" ] && [ \"$CACHED_COMMIT_REF\" != \"$COMMIT_REF\" ] && git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- website netlify.toml"
+[[headers]]
+  for = "/*"
+  [headers.values]
+    # Only Telegram may show the page inside itself: the dashboard opens in the bot.
+    Content-Security-Policy = "frame-ancestors https://web.telegram.org"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
