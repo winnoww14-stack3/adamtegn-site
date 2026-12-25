@@ -13,3 +13,9 @@
     Permissions-Policy = "camera=(), microphone=(), geolocation=(), payment=()"
     X-Content-Type-Options = "nosniff"
     Referrer-Policy = "strict-origin-when-cross-origin"
+# The pages live on Cloudflare now (branch `cloudflare`). Whoever comes to adamtegn.com is sent there.
+[[redirects]]
+  from = "/*"
+  to = "https://www.adamtegn.com/:splat"
+  status = 301
+  force = true
