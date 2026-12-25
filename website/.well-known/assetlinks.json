@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "et.adamtegn.app",
+      "sha256_cert_fingerprints": [
+        "7A:95:F9:28:6F:EB:4E:DA:42:8E:54:B2:C4:B3:1E:FD:6D:F7:03:82:D9:98:05:94:17:C6:BE:7E:5C:3E:72:47"
+      ]
+    }
+  }
+]
